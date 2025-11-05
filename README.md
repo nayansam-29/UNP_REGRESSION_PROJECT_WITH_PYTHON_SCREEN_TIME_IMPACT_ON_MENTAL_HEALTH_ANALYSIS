@@ -1,1 +1,7 @@
 # UNP_REGRESSION_PROJECT_WITH_PYTHON_SCREEN_TIME_IMPACT_ON_MENTAL_HEALTH_ANALYSIS
+
+During my value-added course with United Network of Professionals (UNP Education), I developed a regression model to analyze the relationship between digital habits and mental health using Python. The project involved preprocessing a large dataset by handling missing values, removing outliers, and scaling features. Through exploratory data analysis, I identified key factors like screen time, sleep hours, and stress levels influencing mood scores. I trained and evaluated multiple regression models including Linear Regression, Decision Tree, and Random Forest, with Random Forest providing the best accuracy. This project enhanced my skills in data cleaning, feature engineering, statistical analysis, and predictive modeling, applied to digital behavior and mental well-being.
+
+Google Colab Code Link: https:https://drive.google.com/file/d/1VnDBhInjLMsymU_jFqgY65v4yELl5j8p/view?usp=drive_link
+
+Project Presentation Link: https://drive.google.com/file/d/16bAQEpTiTCKUC8dS9TipqjK3Bpwjxc5q/view?usp=drive_link
